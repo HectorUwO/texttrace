@@ -1,0 +1,9 @@
+packages:
+  - '.'
+
+allowBuilds:
+  tesseract.js: false
+  unrs-resolver: false
+
+publicHoistPattern:
+  - '@inertiajs/core'
